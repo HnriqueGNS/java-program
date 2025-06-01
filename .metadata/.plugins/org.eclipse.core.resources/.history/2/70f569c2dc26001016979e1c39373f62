@@ -1,0 +1,16 @@
+package Application;
+
+import java.text.SimpleDateFormat;
+import java.util.Date;
+
+public class Program {
+
+	public static void main(String[] args) {
+		SimpleDateFormat sdk = new SimpleDateFormat("dd/MM/yyyy");
+		Date day = new Date();
+		
+		Date days = sds.parse("01/05/2025");
+		System.out.print(day);
+	}
+
+}

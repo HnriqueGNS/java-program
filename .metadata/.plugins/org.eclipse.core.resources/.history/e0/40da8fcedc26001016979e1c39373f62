@@ -1,0 +1,22 @@
+package Application;
+
+import java.text.ParseException;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+
+public class Program {
+
+	public static void main(String[] args) throws ParseException {
+		SimpleDateFormat sdk = new SimpleDateFormat("dd/MM/yyyy");
+		SimpleDateFormat sdk2 = new SimpleDateFormat("dd/MM/yyyy HH:mm:ss");
+		
+		Date y1 = sdk.parse("01/05/2025");
+		Date y2 = sdk2.parse("01/05/2025 19:35");
+		
+		System.out.println(y1);
+		System.out.println(y2);
+		
+		
+	}
+
+}
